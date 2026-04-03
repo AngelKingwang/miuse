@@ -1,0 +1,43 @@
+.header {
+  width: 100%;
+  height: 1.04rem;
+  background: url('/img/bg.jpg') no-repeat;
+  background-size: cover;
+  position: fixed;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav span {
+  width: 0.84rem;
+  font-size: 0.5rem;
+  line-height: 1.04rem;
+  text-align: center;
+  color: #fff;
+}
+
+.nav ul {
+  width: 4.72rem;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav ul li {
+  flex-basis: 25%;
+  font-size: 0.34rem;
+  color: #787d8a;
+  line-height: 1.04rem;
+  text-align: center;
+  cursor: pointer;
+}
+
+.nav ul li.active {
+  color: #fff;
+}

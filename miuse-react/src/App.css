@@ -1,0 +1,37 @@
+@import url('/css/font/iconfont.css');
+
+.app {
+  min-height: 100vh;
+  position: relative;
+}
+
+.page-switch {
+  position: fixed;
+  top: 1.2rem;
+  right: 0.2rem;
+  z-index: 150;
+}
+
+.page-switch button {
+  background: rgba(255, 205, 45, 0.9);
+  color: #333;
+  border: none;
+  padding: 0.15rem 0.3rem;
+  border-radius: 0.3rem;
+  font-size: 0.24rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.page-switch button:hover {
+  background: #ffcd2d;
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-stroke-width: 0.2px;
+  -moz-osx-font-smoothing: grayscale;
+}

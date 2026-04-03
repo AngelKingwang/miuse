@@ -1,0 +1,89 @@
+.footer {
+  width: 92%;
+  height: 1.1rem;
+  background: rgba(0, 0, 0, 0.85);
+  position: fixed;
+  bottom: 0;
+  padding: 0.13rem 4%;
+  z-index: 100;
+}
+
+.songName {
+  width: 4.2rem;
+  height: 0.82rem;
+  float: left;
+}
+
+.songName img {
+  width: 0.82rem;
+  height: 0.82rem;
+  border-radius: 50%;
+  float: left;
+  object-fit: cover;
+}
+
+.songName p {
+  width: 3.18rem;
+  float: right;
+  color: #fff;
+  margin: 0;
+}
+
+.songName p span {
+  display: block;
+  width: 3.18rem;
+  height: 0.42rem;
+  line-height: 0.42rem;
+  font-size: 0.28rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.songName p em {
+  font-size: 0.22rem;
+  color: #8f8f96;
+  font-style: normal;
+}
+
+.songBtn {
+  width: 3.5rem;
+  height: 0.82rem;
+  line-height: 0.92rem;
+  float: right;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.songBtn span {
+  color: #ffcd2d;
+  font-size: 0.45rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.songBtn span:hover {
+  transform: scale(1.1);
+}
+
+.songBtn .nextSong {
+  margin: 0 0.2rem;
+}
+
+.songBtn .playing {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.queue-btn {
+  margin-left: 0.2rem;
+}
