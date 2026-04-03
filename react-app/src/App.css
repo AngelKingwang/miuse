@@ -1,0 +1,183 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  color: white;
+  font-size: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.main-content {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2rem;
+  border-radius: 0.2rem;
+  width: 100%;
+  max-width: 600px;
+  backdrop-filter: blur(10px);
+}
+
+.current-song {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.current-song h2 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 100;
+}
+
+.current-song p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+}
+
+.progress-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.time {
+  font-size: 0.875rem;
+  color: #fff;
+  min-width: 50px;
+  text-align: center;
+}
+
+.progress-track {
+  flex: 1;
+  height: 2px;
+  background: #aeada9;
+  position: relative;
+  cursor: pointer;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #ffcd2d;
+  transition: width 0.1s linear;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.control-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0.2rem;
+  background: rgba(255, 205, 45, 0.8);
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.control-btn:hover:not(:disabled) {
+  background: #ffcd2d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 205, 45, 0.4);
+}
+
+.control-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.play-btn {
+  background: rgba(255, 205, 45, 0.9);
+  font-size: 1.25rem;
+  padding: 1rem 2rem;
+}
+
+.play-btn:hover:not(:disabled) {
+  background: #ffcd2d;
+}
+
+.queue-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0.2rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  transition: all 0.3s;
+}
+
+.queue-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.queue {
+  margin-top: 2rem;
+}
+
+.queue h3 {
+  color: #fff;
+  margin-bottom: 1rem;
+  font-weight: 100;
+}
+
+.queue ul {
+  list-style: none;
+  padding: 0;
+}
+
+.queue li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: background 0.3s;
+  color: #94969b;
+}
+
+.queue li:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.queue li.active {
+  background: rgba(255, 205, 45, 0.2);
+  color: #ffcd2d;
+  font-weight: bold;
+}
+
+.queue li span {
+  flex: 1;
+}
+
+.delete-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: #94969b;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.delete-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
